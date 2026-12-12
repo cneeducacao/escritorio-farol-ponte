@@ -1,6 +1,6 @@
 # Parte 1: a base e o motor
 
-> Domingo, 13/12/2026, das 9h às 14h10, com intervalo das 11h05 às 11h25. Este é o manual da aula: leia a seção "Comece por aqui" antes das 9h e deixe o guia aberto ao lado do app do Claude durante a aula. Cada passo explica o que está acontecendo e por quê, o que fazer, o que conferir e o que postar no chat. O [ebook da imersão](https://imersao-ia-advogados.vercel.app/ebook/) aprofunda tudo, para ler com calma depois.
+> Domingo, 13/12/2026, das 9h às 13h05, com intervalo das 11h11 às 11h31. Leia a seção "Comece por aqui" antes das 9h: é lá que está a teoria, para a aula ir logo aos exemplos. Durante a aula, deixe este guia aberto ao lado do app do Claude. O [ebook da imersão](https://imersao-ia-advogados.vercel.app/ebook/) aprofunda tudo, para ler com calma depois.
 
 ## Comece por aqui
 
@@ -38,24 +38,20 @@ A imersão constrói o prédio em quatro partes. As duas primeiras montam a vers
 | 3 | A definir | O conhecimento em escala | Busca, RAG e grafo, para quando a base passar de centenas de documentos |
 | 4 | A definir | O sistema em produção | Agentes na nuvem, rotinas sem o computador ligado, equipe e auditoria |
 
-**Hoje, momento a momento.** O dia tem duas metades: até o intervalo, entender; depois, construir.
+**Hoje, momento a momento.** A primeira hora é para entender, rápido; o resto do dia, para construir.
 
 | Horário | Bloco | O que acontece | Por que importa |
 |---|---|---|---|
-| 9:00 | Abertura | Boas-vindas, o kit na sua máquina, uma demonstração, a votação dos casos | Todo mundo com a mesma pasta, e a primeira prova de que o que muda o resultado é o que está em volta do modelo |
-| 9:36 | O problema | O que é um modelo de IA, por que ele erra no direito brasileiro, e a janela de contexto | Sem entender os dois problemas, as peças do prédio parecem burocracia |
-| 10:00 | A solução | A ponte com a engenharia de software, o associado sem memória, o harness e o prédio | A imagem que organiza todo o resto |
-| 10:11 | O vocabulário | Cada palavra no andar em que mora: harness, agentic OS, skill, script, hook, guardrail, MCP e as outras | Para você reconhecer qualquer novidade e saber onde ela entra |
-| 10:31 | O caminho | Uma tarefa atravessando o prédio, e as quatro partes da imersão | Para ver as peças trabalhando juntas |
-| 10:38 | A arquitetura | A pasta do escritório: cinco gavetas, a pasta de um caso, as sete regras | É onde o prédio mora no seu computador |
-| 10:53 | O starter kit | O que tem dentro, como usar hoje e como vira o seu escritório | O seu material de trabalho |
-| 11:05 | Intervalo | 20 minutos | |
-| 11:25 | A tela e o primeiro trabalho | Como ler a tela do Claude Code, o que aprovar, e a cronologia de um caso | O primeiro trabalho de verdade, para sentir o laço do agente |
-| 11:42 | A base | O segundo cérebro: o arquivo de instruções, a entrevista sobre o escritório, as fichas, estado e evento, os três testes | O andar que resolve "ele não sabe quem somos" e "ele esquece" |
-| 12:40 | As regras | A entrevista sobre o que exige o seu visto, os modos de permissão, a trava da fundação e o hook | O andar que resolve "o que ele pode fazer sozinho" |
-| 13:11 | O acesso | O conector do Jusratio, a citação conferida e a pasta de fundamentação | O andar que resolve a citação inventada |
-| 13:38 | O procedimento | A primeira skill, criada por você, e uma skill pronta de reunião com cliente | O andar que resolve "fazer igual toda vez" |
-| 14:04 | Fechamento | O que você já tem, a tarefa de casa, e o sábado | |
+| 9:00 | Abertura | Boas-vindas, o kit na sua máquina, uma demonstração, a votação dos casos | Todo mundo com a mesma pasta, e a prova de que o que muda o resultado é o que está em volta do modelo |
+| 9:29 | A teoria, em 16 minutos | Os dois problemas, o prédio e as palavras, em resumo (a explicação completa está na leitura abaixo) | O mapa para o resto do dia |
+| 9:45 | A pasta e o kit | As cinco gavetas e o que vem no starter kit | É onde o prédio mora no seu computador |
+| 10:00 | A tela e o primeiro trabalho | Como ler a tela do Claude Code, o que aprovar, e a cronologia de um caso | O primeiro trabalho de verdade |
+| 10:17 | A base | O arquivo de instruções, a entrevista sobre o escritório, as fichas, o documento que chega na entrada, os três testes | O andar que resolve "ele não sabe quem somos" e "ele esquece" |
+| 11:11 | Intervalo | 20 minutos | |
+| 11:31 | As regras | A entrevista sobre o que exige o seu visto, os modos de permissão, a trava da fundação e o hook | O andar que resolve "o que ele pode fazer sozinho" |
+| 12:02 | O acesso | O conector do Jusratio, a citação conferida e a pasta de fundamentação | O andar que resolve a citação inventada |
+| 12:29 | O procedimento | A primeira skill, criada por você, e uma skill pronta de reunião com cliente | O andar que resolve "fazer igual toda vez" |
+| 12:55 | Fechamento | O que você já tem, a tarefa de casa, e o sábado | |
 
 **O que fica para sábado, e por quê.** Hoje você monta os andares de baixo, porque todo o resto se apoia neles. No sábado: o processo de centenas de páginas (como dividir para a IA ler bem), os ajudantes que trabalham em paralelo, o e-mail e a agenda ligados ao Claude, a proposta de honorários completa até o Word, o conferente que revisa o que outro escreveu, as rotinas que rodam sozinhas, e o roteiro para montar o seu escritório a partir do kit.
 
@@ -86,7 +82,7 @@ A imersão constrói o prédio em quatro partes. As duas primeiras montam a vers
 
 O prédio inteiro, montado para um escritório, a gente chama de **Sistema Operacional Agêntico**, ou **Agentic OS**. Não é um produto que se compra nem uma categoria técnica padronizada: é o nome da arquitetura que esta imersão propõe. E a base tem um apelido: **segundo cérebro**, a parte que é inteiramente sua e que vale com qualquer IA.
 
-**8. As palavras que você vai ouvir.** Cada uma mora num andar do prédio. O momento M09b passa por todas com calma, e o glossário no fim deste guia tem a lista completa. As principais:
+**8. As palavras que você vai ouvir.** Cada uma mora num andar do prédio. Na aula, elas aparecem num quadro só, e o glossário no fim deste guia tem a lista completa. As principais:
 
 - **Agente:** o modelo com ferramentas, trabalhando em laço (lê, age, confere, repete) até terminar. No chat, a IA responde; o agente executa. O Claude Code é um agente.
 - **Skill:** um procedimento escrito, o manual de uma tarefa. Um arquivo com nome, descrição e passos; o Claude usa sozinho quando o seu pedido combina com a descrição. É o andar dos procedimentos.
@@ -162,7 +158,7 @@ São seis passos, cerca de 30 minutos. Se travar em algum, não se preocupe: os 
 
 **4. Uma conta no GitHub,** em **github.com**, gratuita. *Por quê:* o GitHub é o site onde o kit está publicado. Para baixar o kit hoje, a conta não é obrigatória, mas no sábado você vai guardar a pasta do seu escritório num repositório privado lá. Crie agora, com calma.
 
-**5. Uma conta no Jusratio,** em **jusratio.com.br**, no plano gratuito, sem cartão. *Por quê:* o Jusratio é uma ferramenta de jurisprudência que se liga ao Claude como conector. Hoje, por volta das 13h15, você vai usá-lo para conferir se as citações de um rascunho existem e dizem o que o rascunho afirma. O plano gratuito tem poucos créditos por mês: guarde para a aula.
+**5. Uma conta no Jusratio,** em **jusratio.com.br**, no plano gratuito, sem cartão. *Por quê:* o Jusratio é uma ferramenta de jurisprudência que se liga ao Claude como conector. Hoje, por volta do meio-dia, você vai usá-lo para conferir se as citações de um rascunho existem e dizem o que o rascunho afirma. O plano gratuito tem poucos créditos por mês: guarde para a aula.
 
 **6. O teste.**
 
@@ -207,7 +203,7 @@ Nos pedidos deste guia, onde aparecer `<caso do contencioso>` ou `<caso extrajud
 
 **Para onde vamos:** começa a aula: o que vamos fazer hoje, e o primeiro passo prático, baixar o kit.
 
-## Entender: o problema, a solução e o que vamos construir
+## Entender, em uma hora
 
 ### M01 · Boas-vindas e o que vamos fazer hoje · 9:00
 
@@ -215,13 +211,12 @@ Começamos combinando o jogo: o que você vai construir, em que ordem, e como ac
 
 **O que está acontecendo:** hoje você monta, na sua máquina, o sistema de um escritório que trabalha com IA: uma pasta com o que o escritório sabe, as regras, os procedimentos e os acessos. O instrutor demonstra num escritório fictício; você repete na mesma pasta. Você não digita comandos: conversa com o Claude e aprova o que ele propõe.
 
-O dia tem duas metades:
+O dia:
 
 | Quando | O quê |
 |---|---|
-| 9h às 11h05 | **Entender.** O kit na sua máquina, uma demonstração, a votação dos casos, os dois problemas da IA na advocacia, a solução (o prédio), todas as palavras que vão aparecer, a arquitetura da pasta e como usar o kit |
-| 11h05 às 11h25 | Intervalo |
-| 11h25 às 14h10 | **Construir.** A tela do Claude Code, a cronologia de um caso, a base (o segundo cérebro), as regras e as permissões, o conector de jurisprudência e a primeira skill |
+| 9h às 10h | **Entender, rápido.** O kit na sua máquina, uma demonstração, a votação dos casos, e a teoria em 16 minutos (a completa está na leitura "Comece por aqui") |
+| 10h às 13h05 | **Construir.** A tela do Claude Code, a cronologia de um caso, a base (o segundo cérebro), as regras e as permissões, o conector de jurisprudência e a primeira skill. Intervalo às 11h11 |
 
 - Todo passo termina com uma pergunta de uma linha. Responda no chat: é assim que o instrutor sabe se a turma está junta.
 - Ficou para trás? Não tente alcançar no meio do passo. No fim de cada bloco, este guia diz como pegar o resultado daquele ponto, na pasta `aula/retomada/` do kit.
@@ -231,7 +226,7 @@ O dia tem duas metades:
 
 **Para onde vamos:** a primeira coisa é garantir que todo mundo tem a mesma pasta na máquina.
 
-### M02 · Git, GitHub e baixar o kit · 9:07
+### M02 · Git, GitHub e baixar o kit · 9:04
 
 Antes de qualquer conceito, todo mundo precisa ter a mesma pasta na máquina. É também o seu primeiro contato com o jeito de trabalhar do dia: você pede, o Claude propõe, você aprova.
 
@@ -259,7 +254,7 @@ Verifique meu ambiente.
 
 **Para onde vamos:** com o kit na máquina, uma demonstração de por que estamos fazendo tudo isso.
 
-### M03 · Demonstração: da reunião ao Word, três vezes · 9:22
+### M03 · Demonstração: da reunião ao Word, três vezes · 9:16
 
 Antes da teoria, uma prova. O instrutor faz o mesmo pedido três vezes, com o mesmo modelo, e muda só o que está em volta dele. Guarde a diferença entre as três respostas: o resto da aula explica por que ela acontece.
 
@@ -271,7 +266,7 @@ Antes da teoria, uma prova. O instrutor faz o mesmo pedido três vezes, com o me
 
 **Para onde vamos:** você viu que o que muda é o que está em volta do modelo. Agora a turma escolhe os casos com que vai trabalhar.
 
-### M04 · Votação dos dois casos · 9:32
+### M04 · Votação dos dois casos · 9:26
 
 Agora você escolhe com o que vai trabalhar. Os dois casos votados são os que você vai usar em todos os passos de hoje.
 
@@ -281,220 +276,25 @@ Agora você escolhe com o que vai trabalhar. Os dois casos votados são os que v
 
 **Para onde vamos:** casos escolhidos. Agora, um passo atrás: por que isto não é um curso de ferramenta.
 
-### M05 · A enxurrada, o mapa e a tese · 9:36
+### M05 · O problema, a solução e as palavras · 9:29
 
-Um passo atrás, antes de construir: por que esta imersão não é um curso de ferramenta.
+Este é o resumo da leitura "A aula em uma história", no começo deste guia. Dezesseis minutos, cinco quadros, e a gente vai para a prática.
 
-**O que está acontecendo:** sai ferramenta nova toda semana, e ninguém acompanha tudo. O que muda toda semana é o modelo e a ferramenta. O que não muda é o que o seu escritório sabe, como trabalha e o que exige antes de algo sair. Isso é seu, e é isso que a imersão organiza. Por isso ela não é um curso de ferramenta: é um mapa, a planta de um prédio, para você reconhecer a próxima novidade e saber em que andar ela entra.
+**O que está acontecendo:**
 
-As quatro falhas mais comuns do uso básico: a **citação inventada**; a **resposta genérica**, que serve a qualquer escritório; o **conhecimento preso** numa conversa que você não acha mais; e o **documento colado inteiro**, sem critério.
+- **O problema 1, o conhecimento:** o modelo é generalista e escreve o texto mais provável. Não sabe a lei vigente numa data, como os tribunais a leem, nem os documentos do seu caso. Daí a **alucinação**: uma petição bem escrita não é uma petição correta.
+- **O problema 2, a mesa:** a janela de contexto tem borda, e mesa cheia é mais cara e pior. Uma sessão por tarefa; o que vale sempre fica num arquivo.
+- **Os cinco sintomas:** lê demais, lê a coisa errada, esquece, trabalha em fila, não confere.
+- **A solução:** não está no prompt, está na arquitetura. O **harness** é tudo em volta do modelo; aqui ele tem a forma de um **prédio**: o motor no subsolo, seis andares (base, regras, procedimentos, acessos, rotinas, controle), três colunas (contexto, orquestração, evolução) e você no telhado. O prédio inteiro é o **Agentic OS**.
+- **As palavras:** um quadro só, com cada palavra no seu andar (skill, script, conector, guardrail, hook...). O glossário completo está no fim deste guia.
 
-**A tese da imersão:** nos últimos anos, a gente aprendeu a pedir melhor. **O próximo salto não está no prompt; está na arquitetura.** O problema da IA na advocacia não é falta de inteligência do modelo. É falta de uma estrutura que o deixe trabalhar com fonte que se confere, com o contexto certo, com memória, com os processos do escritório e com controle. Você não vai aprender a conversar melhor com uma IA: vai construir o ambiente em que qualquer IA trabalha bem. Mais no ebook, em "A tese em uma página".
+**Poste no chat:** qual das falhas você já viveu, em uma palavra (citação inventada, resposta genérica, conhecimento perdido, documento colado inteiro).
 
-**Poste no chat:** qual das quatro falhas você já viveu, em uma palavra.
+**Para onde vamos:** o prédio mora numa pasta. Vamos a ela.
 
-**Para onde vamos:** para entender por que as falhas acontecem, o beabá: o que é o modelo e o primeiro problema.
+### M10 · A pasta e o starter kit · 9:45
 
-### M06 · Problema 1: o conhecimento jurídico não é confiável · 9:40
-
-Para entender por que a IA erra no direito, é preciso saber o que ela é. Este momento é o beabá, e o primeiro dos dois problemas.
-
-**O que está acontecendo:** primeiro, o beabá; depois, o primeiro problema.
-
-- **Modelo (LLM):** o programa que lê e escreve, treinado com muito texto para prever a próxima palavra, e depois ajustado para ser assistente. É alugado e trocável: hoje Claude, amanhã outro.
-- **Chat e agente:** no chat, ele responde; você copia e cola. O **agente** recebe um objetivo e executa os passos, porque tem **ferramentas**: abre arquivo, procura, escreve, confere. Sem ferramentas, o Claude só responde com texto; com ferramentas, ele age.
-- **As três abas do app:** Chat é a conversa que você conhece. Cowork é o agente para trabalho de escritório, que roda num ambiente da Anthropic. Code é o **Claude Code**, o agente que trabalha direto numa pasta do seu computador. A aula é na Code porque nela o sistema inteiro mora numa pasta sua.
-- **Problema 1, o conhecimento:** os modelos são generalistas, treinados com textos de muitos países. Conhecer direito tem degraus: os conceitos, o ordenamento brasileiro, a lei vigente numa data, como os tribunais a leem, e a aplicação aos documentos do seu caso. O modelo vai bem nos dois primeiros; daí para cima, não tem como saber sozinho, porque não consulta uma base oficial antes de responder: escreve o texto mais provável.
-- **Alucinação:** a IA afirma com segurança algo que não existe: artigo inexistente, súmula atribuída ao tribunal errado, entendimento superado apresentado como pacificado. O perigo é o erro bem escrito. **Uma petição bem escrita não é uma petição correta.**
-- **Os quatro limites do modelo sozinho:** não lembra (cada conversa começa do zero), não vê (seus arquivos e sistemas), não age (só diz o que deveria ser feito), não confere (não sabe se está certo).
-- **O laço:** o agente trabalha em laço: reúne o contexto, age, confere o resultado, e repete até terminar. Todo laço precisa de uma regra de quando parar. E conferir pede um instrumento fora do texto, como a calculadora para a conta: a citação se confere na fonte.
-
-Mais no ebook, capítulo 1.
-
-**Para onde vamos:** o primeiro limite, "não lembra", esconde o segundo problema: a mesa.
-
-### M07 · Problema 2: a janela de contexto · 9:50
-
-O segundo problema é menos óbvio e explica muito do que você já viu dar errado: a conversa que vai piorando, o documento longo que vira resposta rasa.
-
-**O que está acontecendo:** o trabalho do advogado é contextual: não basta conhecer cada documento, é preciso ligar um ao outro. E o modelo tem um limite para isso.
-
-Imagine o associado trabalhando numa **mesa**. Tudo o que ele considera ao escrever está em cima da mesa: as instruções do sistema, o arquivo de instruções da pasta, a conversa inteira, cada arquivo que abriu, o resultado de cada ferramenta. Essa mesa é a **janela de contexto**, a memória de trabalho do modelo. Não é o que ele aprendeu no treino; é o que está diante dele agora. Ela tem borda, e é medida em **tokens**: o modelo não lê letra por letra, lê pedacinhos de palavra. O tamanho da mesa e o consumo do seu plano são contados em tokens.
-
-Cada mensagem, cada resposta e cada arquivo aberto entram na mesa e ficam. Com a mesa cheia:
-
-- **fica mais caro:** a conversa inteira é reenviada a cada pedido, e isso consome o seu plano;
-- **acha pior o que está lá:** a Anthropic chama de *context rot*, a podridão do contexto;
-- **o que está no meio se perde mais:** um estudo de 2023 ("Lost in the Middle") viu isso nos modelos da época;
-- **mistura o velho com o novo:** instrução antiga e documento que não importa atrapalham a tarefa de agora;
-- **sobra mais espaço para inventar** (leitura do instrutor, não número de ninguém).
-
-Perto do limite, o Claude Code **resume a conversa** sozinho, e detalhes do começo podem se perder: é como trocar os autos por um memorando escrito pelo próprio associado. Por isso:
-
-- **uma sessão por tarefa:** cada sessão nova começa com a mesa limpa;
-- o que vale sempre fica num **arquivo que ele relê**, não na conversa;
-- o que ele precisa saber fica na **gaveta** (a pasta do escritório), e ele abre só o que a tarefa pede;
-- existe ainda um **caderno** que o Claude preenche sozinho, a memória automática. No kit ela vem desligada, porque o que o escritório sabe tem de estar onde você lê e corrige.
-
-**A conversa é a mesa, que se limpa. A pasta é a gaveta, que é sua.** Mais no ebook, capítulo 1.
-
-**Poste no chat (opcional):** o que está na mesa agora, na sua conversa da verificação de ambiente.
-
-**Para onde vamos:** são esses os dois problemas. No dia a dia, eles aparecem de cinco jeitos.
-
-### M08 · Dois problemas, cinco sintomas; a ponte · 10:00
-
-Com os dois problemas na mão, dá para nomear o que você vê no dia a dia, e perceber que ele não é só seu.
-
-**O que está acontecendo:** os dois problemas, **o conhecimento que não é confiável** e **o contexto mal gerido**, aparecem no dia a dia como cinco sintomas. Nenhum é falta de inteligência. Cada um tem uma peça que o resolve, e você vai montar essas peças.
-
-| Sintoma | O que você vê hoje | A peça | Quando |
-|---|---|---|---|
-| Lê demais | O processo de 800 páginas colado no chat; a conversa que piora | Instruções curtas, índice, documento dividido por peça, uma sessão por tarefa | hoje e sábado |
-| Lê a coisa errada | Cita a minuta velha; responde o honorário antigo | Mapa da pasta, ficha com o que vale hoje em cima, o superado marcado, ordem de onde procurar | hoje |
-| Esquece | Reexplicar o caso todo dia | "Onde paramos", lista de pendências, plano em arquivo | hoje |
-| Trabalha em fila | Demora e mistura um documento com outro | Ajudantes em paralelo, cada um com a própria mesa | sábado |
-| Não confere | Citação inventada, prazo errado | Pasta de fundamentação, conferente que não escreveu o texto, gabarito | hoje e sábado |
-
-**A ponte com a engenharia de software:** o programador que mexe num sistema com milhares de arquivos tem os mesmos dois problemas, e ninguém cola o sistema inteiro numa conversa. A engenharia de software já aprendeu cinco coisas que se transportam para o escritório: **especificar** antes de executar; dar o **contexto certo**, não o máximo; deixar a **base fora da mesa** e buscar só o necessário; dividir entre **especialistas**; e **conferir fora do texto**. A mudança de mentalidade: em vez de entregar o problema inteiro à IA e esperar a solução, a gente constrói a estrutura que organiza o problema. Mais no ebook, capítulo 2.
-
-**Para onde vamos:** para não se perder nas peças, uma imagem só, do começo ao fim: o prédio.
-
-### M09 · O associado, o harness e o prédio · 10:05
-
-Agora a solução. Uma imagem só, que vai acompanhar o resto da imersão.
-
-**O que está acontecendo:** a imagem que atravessa a imersão.
-
-- **O associado sem memória:** o escritório contratou um associado brilhante, que sabe direito como poucos, mas não conhece o escritório e amanhã esquece tudo. O que você entrega a ele? O acervo da casa, as regras do que precisa de visto, o manual de como se faz, os logins, a pauta do dia, e alguém que confere antes de sair. **O modelo de IA é esse associado.**
-- **O harness:** a estrutura em volta do modelo que resolve os quatro limites. Lembrar: arquivos que ele relê. Ver: acesso à pasta. Agir: ferramentas. Conferir: testes e revisão. **Não deixa o modelo mais inteligente; deixa mais útil.**
-- **O prédio:** no subsolo, o **motor** (o modelo, alugado e trocável). Seis **andares**, cada um apoiado no de baixo: **base** (o que a casa sabe), **regras** (o que exige visto), **procedimentos** (como se faz), **acessos** (onde a IA pode entrar), **rotinas** (o que roda sem ninguém pedir), **controle** (quem confere). A base tem duas salas: **conhecimento** e **memória**. Três **colunas** atravessam todos os andares: **contexto**, **orquestração**, **evolução**. No telhado, **você**, que decide, aprova e corrige. A linha em volta é o harness. O prédio inteiro é o **Sistema Operacional Agêntico** (o nome da arquitetura que a imersão propõe, não uma categoria técnica padronizada). A base tem um apelido: **segundo cérebro**.
-- **Por que conferir entre os passos:** cinco passos com 90% de acerto cada dão cerca de 60% no total.
-
-Hoje você monta a base, as regras, um acesso e o primeiro procedimento. Mais no ebook, capítulo 3.
-
-**Para onde vamos:** o prédio está desenhado. Agora, andar por andar, as palavras que você vai ouvir hoje e no sábado.
-
-### M09b · O vocabulário do prédio, andar por andar · 10:11
-
-Este é o nivelamento. Ninguém precisa saber nada disso antes: o objetivo é que, ao fim destes vinte minutos, nenhuma palavra do dia seja estranha.
-
-**O que está acontecendo:** o nivelamento. Toda palavra que vai aparecer hoje e no sábado, no andar em que ela mora, com uma frase. Se você souber o andar, sabe para que a palavra serve. A coluna "quando" diz quando você põe a mão.
-
-**O motor e a engenharia**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Modelo, ou LLM | O motor, no subsolo: lê e escreve. Alugado e trocável | hoje |
-| Agente | O modelo com ferramentas, trabalhando em laço até terminar. O Claude Code é um agente | hoje |
-| Harness | A engenharia do prédio: tudo em volta do modelo que decide o que ele vê, o que pode fazer, como trabalha e quem confere | hoje |
-| Agentic OS, ou Sistema Operacional Agêntico | O prédio inteiro, montado para um escritório. É o nome da arquitetura que a imersão propõe | hoje |
-
-**Andar 1, a Base (o segundo cérebro)**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Conhecimento | O que vale para além de um caso: lei, jurisprudência, doutrina, as posições e os modelos da casa, e os documentos de cada caso | hoje |
-| Memória | O que o escritório viveu: episódica (o que aconteceu, com data), semântica (o que se concluiu), procedural (como se faz), institucional (quem somos e o que decidimos) | hoje |
-| Fonte e página | A fonte é o documento original, que ninguém mexe; a página é a ficha que a IA escreve, apontando para a fonte | hoje |
-| Estado e evento | O que vale hoje fica em cima e é substituído; o que aconteceu fica embaixo e só se acrescenta | hoje |
-| RAG, embeddings | Quando a base passa de centenas de documentos, um sistema de busca acha o trecho certo e traz para a mesa | parte 3 |
-
-**Andar 2, as Regras**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Arquivo de instruções | O `CLAUDE.md` e o `AGENTS.md`: o primeiro papel que vai para a mesa em toda conversa | hoje |
-| Regra escrita | O `regras.md`: o que a IA faz sozinha e o que espera o seu visto | hoje |
-| Raio de dano | A régua para decidir: ler, rascunhar, enviar, protocolar, pagar. Quanto mais alto o degrau, mais visto | hoje |
-| Humano no laço | Você aprova antes de qualquer coisa que não se desfaz | hoje |
-
-**Andar 3, os Procedimentos**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Skill | Um procedimento escrito: o manual de uma tarefa, com nome, descrição e passos. O Claude usa sozinho quando o pedido combina com a descrição | hoje |
-| Playbook | O que a casa faz naquela tarefa (como cobra, o que nunca promete). Mora na base; a skill aponta para ele | hoje |
-| Script | Um programa dentro da skill, para o que tem de sair igual toda vez, como o Word com o papel timbrado | hoje |
-| Especificação | O plano antes da tarefa longa: objetivo, fontes, restrições e o que conta como pronto | sábado |
-
-**Andar 4, os Acessos**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Ferramenta | Uma ação que a IA faz fora da conversa: ler arquivo, buscar, rodar um programa | hoje |
-| Conector, ou MCP | O fio que liga a IA a um sistema, como a jurisprudência ou o e-mail. MCP é o padrão, como uma tomada USB-C | hoje (Jusratio) e sábado |
-| Grounding | Ancorar o que a IA escreve numa fonte que se confere. A IA argumenta; não é ela a autoridade sobre a existência de uma lei | hoje |
-
-**Andar 5, as Rotinas**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Tarefa agendada, ou rotina | O que roda sem ninguém pedir, como ler as publicações do dia às 8h. Precisa do computador ligado | sábado |
-| Na nuvem | A rotina que roda sem o seu computador | parte 4 |
-
-**Andar 6, o Controle**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Guardrail | O nome genérico de qualquer trava. Na imersão são três: | hoje |
-| A regra pede | É texto. A IA pode esquecer | hoje |
-| A permissão pergunta ou proíbe | É configuração da pasta, que o app aplica | hoje |
-| O hook confere | Um programa que o app roda sempre, num momento fixo, sem depender de a IA lembrar | sábado |
-| Gabarito e caso com armadilha | A resposta certa escrita antes de rodar, e um defeito plantado para ver se a IA acha | hoje e sábado |
-| Conferente | Quem confere não é quem escreveu: um segundo Claude, de memória limpa | sábado |
-
-**As três colunas**
-
-| Palavra | O que é | Quando |
-|---|---|---|
-| Janela de contexto | A mesa: tudo o que o modelo vê agora | hoje |
-| Engenharia de contexto | Decidir o que vai para a mesa. O prompt é como você pede; o contexto é o ambiente em que ele trabalha | hoje |
-| Orquestrador e subagente | A conversa principal divide o trabalho; o subagente é um ajudante com a própria mesa, que lê um documento e devolve só a ficha | sábado |
-| Paralelismo | Vários ajudantes ao mesmo tempo. Mais agentes não é mais qualidade: se todos leem a fonte errada, repetem o erro | sábado |
-| Evolução | A sua correção vira regra, tese ou ajuste da skill, e a próxima tarefa já começa sabendo. Não é o modelo aprendendo sozinho: é a base sendo atualizada, com você no controle | sábado |
-
-Se uma palavra nova aparecer amanhã num vídeo ou num curso, pergunte: em que andar ela mora? Mais no ebook, capítulos 4 e 8, e no glossário no fim deste guia.
-
-**Poste no chat:** a palavra de hoje que ainda está mais nebulosa para você.
-
-**Para onde vamos:** você conhece as peças. Agora, uma tarefa inteira passando por elas.
-
-### M09c · Uma tarefa atravessando o prédio; as quatro partes · 10:31
-
-Antes de descer para a pasta, uma tarefa inteira passando pelo prédio, para ver as peças trabalhando juntas.
-
-**O que está acontecendo:** uma contestação num caso de cobrança, do começo ao fim, no prédio montado:
-
-1. **Entrada:** os documentos chegam e são arquivados no caso. (hoje)
-2. **Especificação:** antes de escrever, a IA monta o plano, e você aprova. (sábado)
-3. **Orquestração:** a conversa principal divide o trabalho e chama os ajudantes. (sábado)
-4. **Contexto:** cada ajudante recebe só o que a tarefa dele pede. (sábado)
-5. **Em paralelo:** leitores fazem a ficha de cada peça; o pesquisador busca lei e jurisprudência pelo conector. (sábado)
-6. **Grounding:** o que for citado é conferido na fonte e guardado na pasta de fundamentação do caso. (hoje)
-7. **Redação:** a minuta só cita o que está na pasta de fundamentação. (sábado)
-8. **Verificação:** o conferente dá uma nota a cada citação e ataca a tese; um programa confere o que é mecânico. (sábado)
-9. **Aprovação:** você revisa. Nada sai sem você. (hoje)
-10. **Evolução:** o que você corrigiu vira regra, e a ficha do caso é atualizada. (sábado)
-
-Você não precisou reenviar documento, repetir instrução nem conferir tudo do zero. **Saímos de uma IA que responde perguntas para uma arquitetura que executa processos de trabalho.** Mais no ebook, capítulo 5.
-
-**O caminho da imersão:**
-
-| Parte | Tema | O que constrói |
-|---|---|---|
-| 1, hoje | A base e o motor | A pasta, a base, as regras, um conector, a primeira skill |
-| 2, sábado 19/12 | A operação | Documento grande, especificação, ajudantes em paralelo, controle, rotinas, e a passagem para o seu escritório |
-| 3 | O conhecimento em escala | Busca, embeddings, RAG e grafo, para bases de centenas de documentos |
-| 4 | O sistema em produção | Agentes na nuvem, rotinas sem o computador ligado, equipe, auditoria |
-
-As partes 3 e 4 pedem terminal ou servidor: são a continuação, para quem quiser ir além. Mais no ebook, capítulo 7.
-
-**Para onde vamos:** o prédio é uma imagem; no seu computador, ele é uma pasta. Vamos a ela.
-
-### M10 · A arquitetura proposta: a pasta do escritório · 10:38
-
-O prédio é uma imagem. No seu computador, ele é uma pasta. Este momento mostra como ela está organizada e por quê.
+O prédio é uma imagem. No seu computador, ele é uma pasta: a que você baixou às 9h, com o escritório fictício dentro. A explicação completa do kit está na leitura "O starter kit", no começo deste guia.
 
 **O que está acontecendo:** a arquitetura cabe numa frase: **uma pasta com cinco gavetas, em que cada informação mora num lugar só, a IA lê pouco a cada tarefa e sempre diz de onde tirou.** É a versão simples, que um advogado consegue montar, explicar e manter.
 
@@ -526,74 +326,17 @@ O prédio é uma imagem. No seu computador, ele é uma pasta. Este momento mostr
 
 **Tudo é texto.** Todo arquivo é **Markdown** (`.md`): texto simples com umas marcas (um `#` no começo da linha é título; um `-` é item de lista). Você lê e corrige sem programa especial, qualquer IA lê, e a pasta é sua: se trocar de ferramenta, leva a pasta inteira.
 
-**Faça:** abra a pasta e ache as cinco gavetas, a pasta de um caso e o `pendencias.md`.
+**O kit, em uma linha:** é este escritório fictício já montado, com sete skills prontas em `.claude/skills/`, o `MAPA-DO-KIT.md` (o que trocar quando for o seu) e a pasta `aula/` (este guia, as respostas das entrevistas, a retomada). Depois da imersão, ele vira a fundação do seu escritório.
+
+**Faça:** abra a pasta e ache as cinco gavetas, a pasta de um caso e o `pendencias.md`. Abra o `MAPA-DO-KIT.md` e a pasta `aula/`.
 
 **Poste no chat:** quantos arquivos há em `fundacao`.
 
-**Para onde vamos:** essa é a arquitetura. O que você baixou é uma pasta montada exatamente assim, com um escritório dentro.
-
-### M10b · O starter kit: o que é e como usar · 10:53
-
-A pasta que você baixou às 9h é essa arquitetura, já montada, com um escritório dentro. Agora, o que tem nela e como usar.
-
-**O que está acontecendo:** o starter kit é a pasta que você baixou: um escritório de advocacia **fictício**, o Farol & Ponte Advogados, já montado na arquitetura que você acabou de ver. Dois sócios (consultivo e contencioso), clientes, casos, política de honorários, identidade visual: tudo inventado. É fictício por três motivos: todos começam da mesma pasta e andam juntos; ninguém expõe documento de cliente numa aula; e dá para errar à vontade. Ele está no GitHub, público, e é seu: pode usar, mexer, guardar. No fim da imersão, vira o ponto de partida do seu escritório, peça por peça.
-
-**O que tem dentro:**
-
-| Parte | O que é |
-|---|---|
-| O escritório | As cinco gavetas, com a fundação quase pronta. Faltam o `escritorio.md` e o `regras.md`, que você escreve hoje, por entrevista |
-| Os casos | Quatro casos fictícios, com dez documentos cada. Dois são votados; os outros dois ficam para treinar em casa |
-| `.claude/skills/` | Sete procedimentos prontos (abaixo) |
-| `.claude/settings.json` | A configuração da pasta: a memória automática do Claude vem desligada, para a única memória ser a que você lê |
-| `README.md` | O que é o kit e como começar |
-| `MAPA-DO-KIT.md` | Uma linha por peça, com o que trocar quando for o seu escritório |
-| `CREDITOS.md` | De onde veio cada ideia |
-| `aula/` | Material da imersão, **não do escritório**. O `AGENTS.md` diz ao Claude para só ler quando o pedido citar essa pasta |
-
-**As sete skills prontas:**
-
-| Skill | O que faz |
-|---|---|
-| `verificar-ambiente` | Confere se o computador está pronto. Você já usou |
-| `grill-escritorio` | A entrevista que escreve o `escritorio.md` (quem somos) |
-| `grill-regras` | A entrevista que escreve o `regras.md` (o que exige o seu visto) |
-| `processar-entrada` | Lê o que chegou em `entrada/`, dá o nome pela regra da casa (`fundacao/nomenclatura.md`), arquiva no caso certo e atualiza as fichas. Um script confere os nomes |
-| `reuniao-cliente` | Da transcrição da reunião à ata, às pendências e às fichas |
-| `proposta-honorarios` | Da reunião à proposta em Word. Foi a demonstração do começo |
-| `documento-padrao` | Gera o Word com a identidade visual do escritório. As outras skills chamam esta |
-
-**A pasta `aula/`:**
-
-- `guia-parte-1.md`: este mesmo guia, em texto;
-- `pedidos-parte-1.md`: só os pedidos, para quem preferir a lista curta;
-- `respostas-do-tiago.md`: as respostas das entrevistas, para colar se as opções de clicar não aparecerem;
-- uma pasta por cliente dos casos, com o e-mail que você solta em `entrada/` durante a aula e as perguntas de teste;
-- `retomada/`: o resultado de cada bloco, para quem ficar para trás;
-- `caso-avulso-conflito/`: um caso para o sábado.
-
-**Como usar durante a aula:**
-
-- Este guia fica aberto ao lado do app. Cada momento tem o pedido para copiar (com o botão **Copiar**), o que conferir e o que responder no chat.
-- Onde o pedido diz `<caso do contencioso>` ou `<caso extrajudicial>`, troque pela pasta do caso votado (a tabela está no começo do guia).
-- Ficou para trás? No fim de cada bloco, o guia tem um pedido que copia o resultado daquele bloco da pasta `retomada`.
-- Não edite a fundação à mão durante a aula: daqui a pouco ela fica protegida.
-
-**Depois da aula:** guarde a pasta; no sábado a gente continua dela. Para montar o seu escritório, a ordem está no `MAPA-DO-KIT.md`: primeiro as instruções, depois as duas entrevistas com as suas respostas de verdade, depois honorários e identidade visual. A passagem é feita com calma no fim da parte 2. Se o kit for corrigido, baixe de novo numa pasta nova; não baixe por cima da sua.
-
-**Faça:** abra o `MAPA-DO-KIT.md` e a pasta `aula/`.
-
-**Poste no chat:** o nome de uma skill que já vem pronta.
-
-**Para onde vamos:** intervalo. Na volta, você constrói, andar por andar, começando por saber ler a tela.
-
-### Intervalo · 11:05
-
-Vinte minutos. Até aqui foi para entender; na volta, você constrói, andar por andar. Deixe o app aberto na pasta do kit e este guia na aba ao lado. Se ainda não entrou no Jusratio pelo navegador, aproveite para fazer o login: ele entra às 13h10. Volta às 11h25.
+**Para onde vamos:** chega de teoria. A tela do Claude Code e o primeiro trabalho.
 
 ## Construir: a tela e o primeiro trabalho
 
-### M11 · A tela do Claude Code e o que aprovar · 11:25
+### M11 · A tela do Claude Code e o que aprovar · 10:00
 
 Daqui em diante você constrói. O primeiro passo é saber ler a tela, que foi feita para programador e mostra muita coisa ao mesmo tempo. Saber o que aprovar é a primeira trava do sistema: a sua atenção.
 
@@ -623,7 +366,7 @@ Aprove, abra a diferença, e depois troque o modo para **Aceitar edições**.
 
 **Para onde vamos:** o primeiro trabalho de verdade: a linha do tempo de um caso.
 
-### M12 · A cronologia do caso · 11:32
+### M12 · A cronologia do caso · 10:07
 
 O primeiro trabalho de verdade é o que mais aparece nos cursos de IA para advogado: a linha do tempo do caso a partir dos documentos. Foi escolhido porque só precisa da pasta e porque a resposta se confere. Repare no laço: ele lista a pasta, abre um documento, depois outro.
 
@@ -645,7 +388,7 @@ Depois, abra os dois documentos que ele citou na divergência e confira com os p
 
 ## O segundo cérebro: a base
 
-### M13 · Alugue a inteligência, seja dono do contexto · 11:42
+### M13 · Alugue a inteligência, seja dono do contexto · 10:17
 
 A cronologia saiu, mas repare: ele não sabe quem é o escritório, e amanhã terá esquecido tudo. Começa aqui o primeiro andar, a base, o segundo cérebro.
 
@@ -662,7 +405,7 @@ Toda página que a IA escreve tem o mesmo formato: um **cabeçalho** que é o re
 
 **Para onde vamos:** a base começa pelo papel que o Claude lê primeiro em toda conversa: o arquivo de instruções.
 
-### M14 · O arquivo de instruções · 11:49
+### M14 · O arquivo de instruções · 10:24
 
 O primeiro papel que vai para a mesa em toda conversa é o arquivo de instruções. Antes de escrever qualquer coisa na base, você precisa saber o que ele diz.
 
@@ -674,7 +417,7 @@ Duas linhas importantes do `AGENTS.md`: "se a base não diz, responda que a base
 
 **Para onde vamos:** o arquivo de instruções aponta para a fundação. E o primeiro arquivo dela, quem é o escritório, você escreve agora, por entrevista.
 
-### M15 · Grill 1: quem é o escritório · 11:55
+### M15 · Grill 1: quem é o escritório · 10:30
 
 A base começa por quem é o escritório. E esse texto não pode ser inventado pela IA: tem de sair da cabeça de quem conhece a casa. Por isso, em vez de pedir que ela escreva, você pede que ela entreviste.
 
@@ -696,7 +439,7 @@ Clique nas mesmas opções que o instrutor. No fim, o Claude mostra o arquivo e 
 
 **Para onde vamos:** a casa está descrita. Agora os clientes e os casos.
 
-### M16 · As fichas do cliente e do caso · 12:05
+### M16 · As fichas do cliente e do caso · 10:40
 
 Com o escritório descrito, a base passa aos clientes e aos casos. Aqui aparece a regra mais importante da base: o documento original não se mexe; a IA escreve fichas que apontam para ele.
 
@@ -716,7 +459,7 @@ Depois repita com `<caso extrajudicial>`.
 
 **Para onde vamos:** as fichas estão prontas. O que acontece quando chega uma informação nova que muda o que valia ontem?
 
-### M17 · Estado e evento · 12:19
+### M17 · Estado e evento · 10:54
 
 Uma base que só acumula apodrece: o mesmo valor aparece em três lugares, e a IA responde o antigo. Este passo mostra como a ficha se atualiza sem perder a história.
 
@@ -738,7 +481,7 @@ Repare em como o e-mail é guardado. Quem processa é a skill `processar-entrada
 
 **Para onde vamos:** a base está montada e se atualiza. Mas como saber se ela funciona?
 
-### M18 · Os três testes · 12:27
+### M18 · Os três testes · 11:02
 
 Como saber se a base funciona? Com três perguntas que servem para qualquer base, inclusive a do seu escritório.
 
@@ -757,15 +500,7 @@ Por que o êxito em contencioso tem piso de 10%, e o que nos faria rever essa re
 
 **Poste no chat:** as duas respostas da armadilha, a do Code e a do Chat, em uma linha cada, e se cada uma disse de qual arquivo tirou.
 
-**Para onde vamos:** a base passou nos testes. Antes de subir de andar, como mantê-la viva.
-
-### M19 · Manutenção e a base que cresce · 12:36
-
-Uma base é um jardim, não uma obra pronta. Antes de subir de andar, como ela se mantém e quando ela precisa crescer.
-
-**O que está acontecendo:** base boa tem dono e revisão semanal: o que ficou velho, o que se contradiz, o que entrou. E cresce em degraus: hoje, a pasta com mapa e fichas, que funciona enquanto a base tem algumas dezenas de fontes. Quando passar de centenas de documentos, sobe-se para busca, RAG e grafo de relações: são as partes 3 e 4. **Suba de nível só quando o atual doer.** Mais no ebook, capítulo 2.
-
-**Para onde vamos:** a base está pronta. O segundo andar: o que a IA pode fazer sozinha.
+**Para onde vamos:** a base passou nos testes. Intervalo; na volta, o segundo andar.
 
 ### Fim do bloco: se você ficou para trás
 
@@ -777,9 +512,13 @@ Copie aula/retomada/fundacao/escritorio.md para fundacao/escritorio.md.
 
 As fichas dos casos, refaça com o pedido do M16: são rápidas.
 
+### Intervalo · 11:11
+
+Vinte minutos. A base está montada e testada; na volta, as regras do que exige o seu visto, o conector de jurisprudência e a primeira skill. Deixe o app aberto na pasta do kit. Se ainda não entrou no Jusratio pelo navegador, aproveite para fazer o login: ele entra por volta do meio-dia. Volta às 11h31.
+
 ## Regras e permissões
 
-### M20 · Grill 2: o que exige o seu visto · 12:40
+### M20 · Grill 2: o que exige o seu visto · 11:31
 
 Segundo andar: as regras. A IA já sabe quem é o escritório; agora precisa saber o que pode fazer sozinha e o que espera o seu visto. De novo, por entrevista: a decisão é sua.
 
@@ -801,7 +540,7 @@ Clique nas mesmas opções que o instrutor e autorize a gravação no fim. Se no
 
 **Para onde vamos:** a regra está escrita. Agora, o botão que controla quanto ele faz sem perguntar.
 
-### M21 · Os modos de permissão e o modo de plano · 12:49
+### M21 · Os modos de permissão e o modo de plano · 11:40
 
 A regra está escrita. Mas quanto o Claude faz sem perguntar não é só texto: é um botão no app. Conhecer as posições dele é a primeira forma de controle prático.
 
@@ -819,7 +558,7 @@ Ele mostra o plano antes de fazer. Aprove o plano e veja o arquivo sair. Depois 
 
 **Para onde vamos:** você conhece os modos. Agora, a diferença entre uma regra que pede e uma permissão que trava.
 
-### M22 · A regra pede; a permissão pergunta ou proíbe · 12:56
+### M22 · A regra pede; a permissão pergunta ou proíbe · 11:47
 
 Aqui está a lição central do andar das regras: texto não é trava. Você vai ver a diferença entre pedir e impedir.
 
@@ -845,7 +584,7 @@ O app deve parar e pedir a sua aprovação. **Recuse.**
 
 **Para onde vamos:** duas travas vistas. Falta a terceira.
 
-### M23 · A terceira trava, o hook · 13:05
+### M23 · A terceira trava, o hook · 11:56
 
 Existe uma terceira trava, mais forte que as outras duas. Hoje você só a conhece; no sábado, vê funcionando.
 
@@ -853,7 +592,7 @@ Existe uma terceira trava, mais forte que as outras duas. Hoje você só a conhe
 
 **Para onde vamos:** as três travas estão no mapa. Antes do conector, os hábitos que evitam a mesa cheia.
 
-### M24 · Operar bem · 13:07
+### M24 · Operar bem · 11:58
 
 Antes do conector, quatro hábitos que valem para qualquer uso do Claude Code, e que evitam a maior parte dos problemas de mesa cheia.
 
@@ -878,7 +617,7 @@ Copie aula/retomada/fundacao/regras.md para fundacao/regras.md e aula/retomada/s
 
 ## Conectores: o Jusratio
 
-### M25 · Ferramenta, conector, MCP · 13:11
+### M25 · Ferramenta, conector, MCP · 12:02
 
 Terceiro andar: os acessos. Até aqui o Claude só viu a pasta. Agora ele ganha uma porta para fora, e a pergunta passa a ser: onde mora a verdade?
 
@@ -886,7 +625,7 @@ Terceiro andar: os acessos. Até aqui o Claude só viu a pasta. Agora ele ganha 
 
 **Para onde vamos:** a teoria do conector está dada. Agora, ligar o de jurisprudência.
 
-### M26 · Ligar o Jusratio · 13:17
+### M26 · Ligar o Jusratio · 12:08
 
 Para conferir citação, é preciso uma fonte de fora. Você liga agora o conector de jurisprudência à sua conta.
 
@@ -902,7 +641,7 @@ Pelo Jusratio, ache uma súmula do STJ sobre o tema principal de <caso do conten
 
 **Para onde vamos:** o conector está ligado. Agora, o uso que mais importa: conferir citação.
 
-### M27 · A citação conferida e a pasta de fundamentação · 13:23
+### M27 · A citação conferida e a pasta de fundamentação · 12:14
 
 Este é o passo que resolve a citação inventada, o maior medo de quem usa IA no direito. Um rascunho de estagiário traz três citações; o Claude confere cada uma na fonte, e só o que for confirmado pode ser citado.
 
@@ -928,7 +667,7 @@ Se o Jusratio não achar um artigo de lei, confira o texto no site do Planalto (
 
 ## A primeira skill
 
-### M28 · Skill e playbook · 13:38
+### M28 · Skill e playbook · 12:29
 
 Quarto andar: os procedimentos. Tudo o que você fez hoje pode ser repetido; o que se repete deve virar procedimento escrito.
 
@@ -938,7 +677,7 @@ Quarto andar: os procedimentos. Tudo o que você fez hoje pode ser repetido; o q
 
 **Para onde vamos:** você sabe o que é uma skill. Agora, criar a sua.
 
-### M29 · A cronologia vira skill · 13:43
+### M29 · A cronologia vira skill · 12:34
 
 Agora você cria a sua primeira skill, do jeito certo: rodando a tarefa, corrigindo o que saiu errado, e só então pedindo que vire um procedimento.
 
@@ -970,7 +709,7 @@ Faça a cronologia de <caso extrajudicial>.
 
 **Para onde vamos:** você criou um procedimento. Agora, um pronto, mais completo.
 
-### M30 · A skill pronta de reunião com cliente · 13:56
+### M30 · A skill pronta de reunião com cliente · 12:47
 
 Uma skill que já vem pronta no kit, para você ver um procedimento completo: da transcrição da reunião à ata, às promessas e às fichas.
 
@@ -988,7 +727,7 @@ Abra a ata em `trabalho/` e o `pendencias.md`.
 
 **Para onde vamos:** o dia está montado. O fechamento: o que você já tem e o que vem no sábado.
 
-### M31 · O que você já tem; para casa; dia 19 · 14:04
+### M31 · O que você já tem; para casa; dia 19 · 12:55
 
 Fechamento: o que você montou hoje, em que andar cada peça está, e o que vem no sábado.
 
