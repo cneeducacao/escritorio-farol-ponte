@@ -26,7 +26,7 @@ Uma tabela com os itens, cada um com "ok" ou "falta", e depois, só para o que f
 - **Python no Windows:** baixar em python.org/downloads e, na primeira tela do instalador, marcar "Add python.exe to PATH". Depois, fechar e abrir o app do Claude.
 - **Python ou Git no Mac:** o próprio sistema oferece instalar as ferramentas de desenvolvedor da Apple, que trazem o Git; se aparecer a janela, aceitar. Para o Python, python.org/downloads.
 - **Git no Windows:** baixar em git-scm.com e instalar com as opções que já vêm marcadas. Depois, fechar e abrir o app do Claude.
-- **Pasta num serviço de nuvem:** mover a pasta inteira para a Área de Trabalho ou para Documentos (fora do OneDrive), e abrir de novo pela aba Code.
+- **Pasta num serviço de nuvem:** mover a pasta inteira para uma pasta `Imersao` dentro da pasta de usuário (no Mac, `/Users/<usuário>/Imersao`; no Windows, `C:\Users\<usuário>\Imersao`), fora da Área de Trabalho e de Documentos, que muitas vezes são sincronizadas com a nuvem, e abrir de novo pela aba Code.
 - **Arquivo do kit faltando:** baixar o kit de novo.
 
 Se tudo estiver certo, diga só: "Tudo pronto." e a tabela.

@@ -1,6 +1,9 @@
 # Aldeia Participações S.A.
 
-Cliente fictício, escrito para a aula.
+- Origem: advogado
+- Fonte: cadastro do escritório (cliente fictício, escrito para a aula)
+- Conferido em: 12/12/2026
+- Status: vigente
 
 ## Estado atual
 
@@ -13,7 +16,7 @@ Cliente fictício, escrito para a aula.
 
 ## Log
 
-- 12/11/2026: reunião trimestral. Pauta: sucessão na diretoria.
-- 03/08/2026: alteração do contrato social da Aldeia Recapagem registrada.
-- 01/07/2026: contrato de assessoria continuada renovado por 12 meses.
 - 14/03/2025: início do relacionamento, com a constituição da Aldeia Participações.
+- 01/07/2026: contrato de assessoria continuada renovado por 12 meses.
+- 03/08/2026: alteração do contrato social da Aldeia Recapagem registrada.
+- 12/11/2026: reunião trimestral. Pauta: sucessão na diretoria.

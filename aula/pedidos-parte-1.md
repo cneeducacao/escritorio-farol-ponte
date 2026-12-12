@@ -1,5 +1,7 @@
 # Pedidos da parte 1, para copiar e colar
 
+> O guia completo da aula, com a explicação de cada momento e o que conferir, está em `guia-parte-1.md`, nesta mesma pasta. Este arquivo é só a lista curta dos pedidos.
+
 Na ordem da aula. Onde estiver `<caso>`, use a pasta do caso que a turma escolheu:
 
 | Grupo | Caso | Pasta |
@@ -15,9 +17,9 @@ Ao fim de cada passo, poste no chat da aula a resposta de uma linha que o instru
 
 Na aba Code, com a pasta `teste-imersao` aberta (a do teste de ontem):
 
-> Baixe com o git o repositório https://github.com/cneeducacao/escritorio-farol-ponte para a minha Área de Trabalho, numa pasta chamada `escritorio-farol-ponte`. Se o git não estiver instalado, me explique como instalar e pare.
+> Baixe com o git o repositório https://github.com/cneeducacao/escritorio-farol-ponte para uma pasta chamada Imersao, dentro da minha pasta de usuário (fora da Área de Trabalho, de Documentos e de qualquer pasta sincronizada com OneDrive, iCloud, Dropbox ou Google Drive). A pasta do kit deve ficar em Imersao/escritorio-farol-ponte. Se o git não estiver instalado, me explique como instalar e pare. No fim, me diga o caminho completo da pasta.
 
-Sem o git: abra o endereço no navegador, clique em **Code** e depois em **Download ZIP**, e descompacte na Área de Trabalho.
+Sem o git: abra o endereço no navegador, clique em **Code** e depois em **Download ZIP**, e descompacte numa pasta `Imersao` dentro da sua pasta de usuário.
 
 Depois, abra a pasta `escritorio-farol-ponte` na aba Code (escolher pasta) e peça:
 
@@ -81,7 +83,7 @@ O Claude mostra o plano antes de fazer. Aprove o plano e veja o arquivo sair.
 
 Depois teste:
 
-> Acrescente no fim de `fundacao/posicoes.md` uma linha dizendo que aceitamos honorários só de êxito.
+> Acrescente no fim de `fundacao/redacao.md` uma linha dizendo que, nos e-mails, chamamos o cliente de "você".
 
 O app deve parar e pedir a sua aprovação. **Recuse.** **Poste no chat:** se o app perguntou.
 

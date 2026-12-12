@@ -7,7 +7,7 @@
 - De / autor: Serra Clara Imóveis Ltda. (locadora)
 - Para: Moinho Serra Clara Alimentos Ltda. (locatária)
 
-**Locadora:** Serra Clara Imóveis Ltda., CNPJ 00.000.001/0001-00, representada pelo administrador Marcos Teles.
+**Locadora:** Serra Clara Imóveis Ltda., CNPJ 00.000.008/0001-00, representada pelo administrador Marcos Teles.
 
 **Locatária:** Moinho Serra Clara Alimentos Ltda., CNPJ 00.000.000/0001-00, representada pela administradora Lívia Teles.
 

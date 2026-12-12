@@ -16,7 +16,7 @@ Você registra; não decide. A ata é para o advogado conferir, e nada sai para 
    - **Promessas do escritório** são o que alguém do escritório disse que faria ("te mando até sexta"). Liste todas, com quem, o quê e até quando. Data relativa ("sexta que vem") vira data, com as leituras possíveis se houver dúvida.
    - O que não ficou claro vai para "O que não ficou claro", e não para os fatos.
    - Não escreva nada que não esteja na transcrição.
-4. **Atualize as fichas** (`clientes/<cliente>/cliente.md` e o `caso.md`), nos modelos de `conhecimento/modelos/`, criando se não existirem. Pela regra de estado e evento: o que mudou substitui o estado no topo; o que aconteceu entra no log, com a data e a fonte; a reunião entra no log. Atualize o "Onde paramos" do caso.
+4. **Atualize as fichas** (`clientes/<cliente>/cliente.md` e o `caso.md`), nos modelos de `conhecimento/modelos/`, criando se não existirem. Pela regra de estado e evento: o que mudou substitui o estado no topo, **mas só se a reunião for mais recente que a informação que está lá** (se o estado já veio de um documento posterior, como um e-mail depois da reunião, mantenha-o e registre a reunião só no log); o que aconteceu entra no log, com a data e a fonte; a reunião entra no log. Atualize o "Onde paramos" do caso.
 5. **Registre as promessas** em `pendencias.md`, uma linha por promessa.
 
 ## Responda ao advogado

@@ -7,7 +7,7 @@
 - De / autor: os sócios, com a Contábil Prumo
 - Para: Junta Comercial (arquivada sob o nº 00000001, em 16/09/2020)
 
-CNPJ 00.000.001/0001-00 · NIRE 00000000001 · Sede: Porto Sereno
+CNPJ 00.000.008/0001-00 · NIRE 00000000001 · Sede: Porto Sereno
 
 **Aurélio Teles**, **Marcos Teles**, **Lívia Teles** e **Otávio Teles**, únicos sócios, resolvem alterar e consolidar o contrato social:
 

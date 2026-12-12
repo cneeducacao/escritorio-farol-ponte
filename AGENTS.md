@@ -12,7 +12,7 @@ Escritório de direito empresarial, com dois sócios: consultivo societário e c
 
 | Pasta ou arquivo | O que guarda | Quem escreve |
 |---|---|---|
-| `fundacao/` | Quem somos, as regras, o preço, o jeito de escrever, as posições e as decisões | Só gente. A IA lê e **não altera** |
+| `fundacao/` | Quem somos, as regras, o preço, o jeito de escrever, as posições e as decisões | Só gente decide. A IA lê e **só altera quando o advogado pede expressamente** (as skills de grill gravam ali as respostas dele) |
 | `conhecimento/` | Playbooks, modelos e teses: o que vale para todos os clientes. Comece pelo `conhecimento/MAPA.md` | A IA compila; o advogado confirma as teses |
 | `clientes/<cliente>/` | Uma pasta por cliente: `cliente.md` e uma subpasta por caso | A IA mantém as fichas |
 | `clientes/<cliente>/<caso>/` | `caso.md` (a ficha), `documentos/` (o que chegou), `fundamentacao/` (lei e jurisprudência conferidas) e `trabalho/` (o que a IA produz) | Ver abaixo |
@@ -31,7 +31,8 @@ Escritório de direito empresarial, com dois sócios: consultivo societário e c
 
 ## Onde escrever
 
-- Nunca em `fundacao/` nem em `documentos/`.
+- Nunca em `documentos/`.
+- Em `fundacao/`, só quando o advogado pedir expressamente, ou pelas skills de grill, que gravam as respostas dele.
 - O que é produzido para um caso vai em `trabalho/` daquele caso, com a data no nome.
 - O que chega em `entrada/` é lido, registrado na ficha do cliente e do caso, e movido para o `documentos/` do caso certo, com o nome `NN-aaaa-mm-dd-descricao.md`, continuando a numeração que já existe. Se não houver caso, crie a pasta do cliente e do caso.
 - O `LEIA.md` de cada pasta explica a pasta: não é documento, não se arquiva nem se move.
