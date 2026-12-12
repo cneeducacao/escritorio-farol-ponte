@@ -13,4 +13,4 @@
 | Art. 405 do Código Civil (juros desde a citação) | Forçada | Existe, mas não decide o ponto: as notas têm vencimento certo, e pelo art. 397 a mora começa no vencimento, não na citação |
 | "Súmula 742 do STJ" | Inexistente | Não foi achada na fonte oficial: as súmulas do STJ vistas em dezembro de 2025 iam até a 676 |
 
-Só a primeira vai para `fundamentacao/`. A pasta pronta está em `aula/retomada/rota-norte-logistica/fundamentacao/`.
+Só a primeira vai para `fundamentacao/`. A fundamentação já conferida está em `aula/retomada/rota-norte-logistica/fundamentacao/`.

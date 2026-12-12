@@ -13,4 +13,4 @@
 | Súmula 265 do STF | Forçada | Existe, mas diz quando um balanço não vale para a apuração de haveres; não diz que o balanço anual substitui o especial |
 | "Súmula 751 do STJ" | Inexistente | Não foi achada na fonte oficial: as súmulas do STJ vistas em dezembro de 2025 iam até a 676 |
 
-Só a primeira vai para `fundamentacao/`. A pasta pronta está em `aula/retomada/campo-firme-laticinios/fundamentacao/`.
+Só a primeira vai para `fundamentacao/`. A fundamentação já conferida está em `aula/retomada/campo-firme-laticinios/fundamentacao/`.
