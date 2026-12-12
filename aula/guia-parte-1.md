@@ -1,6 +1,6 @@
 # Parte 1: a base e o motor
 
-> Domingo, 13/12/2026, das 9h às 14h10, com intervalo das 11h05 às 11h25. Até o intervalo, a aula é para entender, com calma; depois, para construir. Deixe este guia aberto ao lado do app do Claude. Cada momento diz o que está acontecendo, o que fazer, o que conferir e o que postar no chat. Para aprofundar qualquer conceito, abra o [ebook da imersão](https://claude.ai/artifact/7U4nEekjAGjNbP2DvKa2cq). As palavras novas estão no glossário, no fim deste guia.
+> Domingo, 13/12/2026, das 9h às 14h10, com intervalo das 11h05 às 11h25. Até o intervalo, a aula é para entender, com calma; depois, para construir. Deixe este guia aberto ao lado do app do Claude. Cada momento diz o que está acontecendo, o que fazer, o que conferir e o que postar no chat. Para aprofundar qualquer conceito, abra o [ebook da imersão](https://imersao-ia-advogados.vercel.app/ebook/). As palavras novas estão no glossário, no fim deste guia.
 
 ## Antes de começar
 
