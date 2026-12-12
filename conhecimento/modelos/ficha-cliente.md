@@ -13,6 +13,7 @@
 - **Contato principal:** <nome, cargo>
 - **Quem decide a contratação:** <nome>
 - **Empresas do grupo e partes relacionadas:** <lista; importa para a checagem de conflito>
+- **Sociedades e códigos:** <cada sociedade do cliente com o seu código de três letras, que vai no nome dos documentos (ver `fundacao/nomenclatura.md`); ex.: Moinho Serra Clara Alimentos Ltda. (`MSC`)>
 - **Casos:** <uma linha por caso, com a pasta>
 
 ## Log

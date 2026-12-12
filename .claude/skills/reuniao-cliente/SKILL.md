@@ -9,7 +9,7 @@ Você registra; não decide. A ata é para o advogado conferir, e nada sai para 
 
 ## Passo a passo
 
-1. **Ache a transcrição.** No `documentos/` do caso ou em `entrada/`. Se estiver em `entrada/`, crie a pasta do cliente e do caso se não existirem, e mova a transcrição para o `documentos/` do caso. Se o advogado colou o texto, grave-o primeiro nesse `documentos/`, sem alterar nada.
+1. **Ache a transcrição.** No `documentos/` do caso ou em `entrada/`. Se estiver em `entrada/`, processe-a primeiro pela skill `processar-entrada`, que dá o nome da regra da casa (tipo `TRANSC`) e a move para o `documentos/` do caso. Se o advogado colou o texto, grave-o primeiro nesse `documentos/`, sem alterar nada.
 2. **Leia a transcrição inteira,** e as fichas do cliente e do caso, se existirem.
 3. **Escreva a ata** no modelo `conhecimento/modelos/ata.md`, em `clientes/<cliente>/<caso>/trabalho/aaaa-mm-dd-ata-<assunto>.md`, com a data da reunião.
    - Cada fato e cada decisão leva a marca de tempo da transcrição.

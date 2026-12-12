@@ -9,6 +9,7 @@ Cliente fictício, escrito para a aula.
 - **O que fazemos:** defesa numa ação de indenização movida por ex-paciente.
 - **Fase:** aguardando perícia, em primeira instância.
 - **Contato principal:** Paula Nery, administradora.
+- **Sociedades e códigos:** Clínica Vértice Ltda. (`CLV`).
 
 ## Log
 

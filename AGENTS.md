@@ -34,7 +34,7 @@ Escritório de direito empresarial, com dois sócios: consultivo societário e c
 - Nunca em `documentos/`.
 - Em `fundacao/`, só quando o advogado pedir expressamente, ou pelas skills de grill, que gravam as respostas dele.
 - O que é produzido para um caso vai em `trabalho/` daquele caso, com a data no nome.
-- O que chega em `entrada/` é lido, registrado na ficha do cliente e do caso, e movido para o `documentos/` do caso certo, com o nome `NN-aaaa-mm-dd-descricao.md`, continuando a numeração que já existe. Se não houver caso, crie a pasta do cliente e do caso.
+- O que chega em `entrada/` é processado pela skill `processar-entrada`: lido, nomeado pela regra de `fundacao/nomenclatura.md` (`NN__ENT__TIPO__QUALIFICADOR__descricao`), movido para o `documentos/` do caso certo e registrado nas fichas do cliente e do caso. Se não houver caso, pergunte antes de criar a pasta do cliente e do caso.
 - O `LEIA.md` de cada pasta explica a pasta: não é documento, não se arquiva nem se move.
 
 ## Toda página que você escrever

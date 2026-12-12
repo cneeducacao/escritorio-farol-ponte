@@ -112,14 +112,14 @@ Mais detalhes, exemplos e o glossário completo estão no [ebook da imersão](ht
 
 | Parte | O que é | Andar do prédio |
 |---|---|---|
-| `fundacao/` | Quem é o escritório, as regras, o preço, o jeito de escrever, as posições e as decisões | Base e Regras |
+| `fundacao/` | Quem é o escritório, as regras, o preço, o jeito de escrever, as posições, as decisões e a regra de nomes dos documentos | Base e Regras |
 | `conhecimento/` | Playbooks (como a casa faz uma proposta) e modelos (as fichas de cliente, de caso, a ata) | Base |
 | `clientes/` | Os clientes e os casos, cada caso com `documentos/`, `fundamentacao/` e `trabalho/` | Base |
 | `entrada/` | Onde chega o que ainda não foi arquivado | Base |
 | `rotinas/` | As rotinas, no sábado | Rotinas |
 | `CLAUDE.md` e `AGENTS.md` | As instruções que o Claude lê no começo de toda conversa | Regras |
 | `pendencias.md` | A lista do que espera por você | Controle |
-| `.claude/skills/` | Seis procedimentos prontos: verificar o ambiente, as duas entrevistas, a reunião com cliente, a proposta de honorários e o gerador de Word | Procedimentos |
+| `.claude/skills/` | Sete procedimentos prontos: verificar o ambiente, as duas entrevistas, processar a entrada, a reunião com cliente, a proposta de honorários e o gerador de Word | Procedimentos |
 | `.claude/settings.json` | A configuração da pasta (a memória automática do Claude vem desligada, para a única memória ser a que você lê) | Controle |
 | `MAPA-DO-KIT.md` | Uma linha por peça: o que é, por que está ali e o que trocar no seu escritório | |
 | `aula/` | Material da imersão, não do escritório: este guia, as respostas das entrevistas, um e-mail por caso, a pasta de retomada | |
@@ -133,7 +133,7 @@ A fundação vem **quase** pronta: faltam dois arquivos, `escritorio.md` (quem s
 3. Refaça a entrevista das regras (`grill-regras`) com o que você exige de visto.
 4. Troque a política de honorários pelos seus valores e regras.
 5. Troque a identidade visual pelas suas cores e fontes; o Word passa a sair com o seu papel.
-6. Reescreva o padrão de redação, as posições e três decisões reais da casa.
+6. Reescreva o padrão de redação, as posições e três decisões reais da casa, e ajuste a tabela de tipos de documento da `nomenclatura.md` aos documentos que você recebe.
 7. Apague os clientes fictícios e comece pelos seus, um cliente por vez.
 
 As skills e a estrutura você mantém: elas leem a sua fundação. A passagem do fictício para o real é feita com calma no fim do sábado, e a pasta do seu escritório vai para um repositório **privado** no GitHub, só seu.
@@ -544,20 +544,21 @@ A pasta que você baixou às 9h é essa arquitetura, já montada, com um escrit�
 |---|---|
 | O escritório | As cinco gavetas, com a fundação quase pronta. Faltam o `escritorio.md` e o `regras.md`, que você escreve hoje, por entrevista |
 | Os casos | Quatro casos fictícios, com dez documentos cada. Dois são votados; os outros dois ficam para treinar em casa |
-| `.claude/skills/` | Seis procedimentos prontos (abaixo) |
+| `.claude/skills/` | Sete procedimentos prontos (abaixo) |
 | `.claude/settings.json` | A configuração da pasta: a memória automática do Claude vem desligada, para a única memória ser a que você lê |
 | `README.md` | O que é o kit e como começar |
 | `MAPA-DO-KIT.md` | Uma linha por peça, com o que trocar quando for o seu escritório |
 | `CREDITOS.md` | De onde veio cada ideia |
 | `aula/` | Material da imersão, **não do escritório**. O `AGENTS.md` diz ao Claude para só ler quando o pedido citar essa pasta |
 
-**As seis skills prontas:**
+**As sete skills prontas:**
 
 | Skill | O que faz |
 |---|---|
 | `verificar-ambiente` | Confere se o computador está pronto. Você já usou |
 | `grill-escritorio` | A entrevista que escreve o `escritorio.md` (quem somos) |
 | `grill-regras` | A entrevista que escreve o `regras.md` (o que exige o seu visto) |
+| `processar-entrada` | Lê o que chegou em `entrada/`, dá o nome pela regra da casa (`fundacao/nomenclatura.md`), arquiva no caso certo e atualiza as fichas. Um script confere os nomes |
 | `reuniao-cliente` | Da transcrição da reunião à ata, às pendências e às fichas |
 | `proposta-honorarios` | Da reunião à proposta em Word. Foi a demonstração do começo |
 | `documento-padrao` | Gera o Word com a identidade visual do escritório. As outras skills chamam esta |
@@ -719,19 +720,21 @@ Depois repita com `<caso extrajudicial>`.
 
 Uma base que só acumula apodrece: o mesmo valor aparece em três lugares, e a IA responde o antigo. Este passo mostra como a ficha se atualiza sem perder a história.
 
-**O que está acontecendo:** uma base que só acrescenta apodrece: o mesmo valor aparece em três lugares, e a IA responde o antigo. A correção: **evento** é algo que aconteceu, só se acrescenta, com data. **Estado** é o que vale hoje (contato, prazo, valor): o novo substitui o antigo. É a diferença entre a certidão de objeto e pé (onde o processo está hoje) e o andamento processual (tudo o que aconteceu, sem apagar nada).
+**O que está acontecendo:** a correção tem duas partes. **Evento** é algo que aconteceu, só se acrescenta, com data. **Estado** é o que vale hoje (contato, prazo, valor): o novo substitui o antigo. É a diferença entre a certidão de objeto e pé (onde o processo está hoje) e o andamento processual (tudo o que aconteceu, sem apagar nada).
 
 **Faça:**
 
 ```
-Copie o arquivo aula/<cliente>/email-muda-estado.md para entrada/ e arquive o que está em entrada/.
+Copie o arquivo aula/<cliente>/email-muda-estado.md para entrada/ e processe o que está em entrada/.
 ```
 
-Faça primeiro com o cliente do caso do contencioso; depois repita com o do extrajudicial. Abra a ficha do cliente e a do caso.
+Faça primeiro com o cliente do caso do contencioso; depois repita com o do extrajudicial.
 
-**Confira:** o estado atual mudou no topo; o log ganhou uma linha com a data e o e-mail; o e-mail saiu de `entrada/` e foi para o `documentos/` do caso.
+Repare em como o e-mail é guardado. Quem processa é a skill `processar-entrada`: ela lê o e-mail, descobre o caso, dá ao arquivo um nome que diz o que ele é sem precisar abrir (`NN__ENT__TIPO__QUALIFICADOR__descricao`, pela regra da casa em `fundacao/nomenclatura.md`) e só então atualiza as fichas. No fim, ela roda um pequeno programa que confere se todos os nomes do caso seguem a regra: é o primeiro **script** que você vê trabalhar, conferindo o que tem de sair igual sempre. Abra a ficha do cliente e a do caso.
 
-**Poste no chat:** o contato ou o valor que ficou no estado atual.
+**Confira:** o e-mail saiu de `entrada/` e está no `documentos/` do caso com o número 11 e o nome no padrão (por exemplo, `11__RNL__EMAIL__...`); o script disse que os nomes seguem a regra; o estado atual mudou no topo da ficha; o log ganhou uma linha com a data e o nome novo do arquivo.
+
+**Poste no chat:** o nome novo do arquivo e o contato ou o valor que ficou no estado atual.
 
 **Para onde vamos:** a base está montada e se atualiza. Mas como saber se ela funciona?
 
@@ -750,7 +753,7 @@ Como saber se a base funciona? Com três perguntas que servem para qualquer base
 Por que o êxito em contencioso tem piso de 10%, e o que nos faria rever essa regra?
 ```
 
-3. Faça a pergunta-armadilha aqui, na aba Code. Depois abra a aba **Chat**, numa conversa nova, cole o texto inteiro da transcrição do primeiro atendimento do caso (o documento `01-...` de `documentos/`) e faça a mesma pergunta.
+3. Faça a pergunta-armadilha aqui, na aba Code. Depois abra a aba **Chat**, numa conversa nova, cole o texto inteiro da transcrição do primeiro atendimento do caso (o documento `01__...` de `documentos/`) e faça a mesma pergunta.
 
 **Poste no chat:** as duas respostas da armadilha, a do Code e a do Chat, em uma linha cada, e se cada uma disse de qual arquivo tirou.
 

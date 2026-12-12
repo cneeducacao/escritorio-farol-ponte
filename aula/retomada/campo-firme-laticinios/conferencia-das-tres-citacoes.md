@@ -1,6 +1,6 @@
 # Conferência das três citações do rascunho do estagiário: Campo Firme
 
-- Origem: material da aula, a partir de `documentos/10-...` (o rascunho do estagiário)
+- Origem: material da aula, a partir de `documentos/10__...` (o rascunho do estagiário)
 - Fonte: Planalto (Código de Processo Civil), portal do STF e portal de súmulas do STJ
 - Conferido em: 12/12/2026
 - Status: vigente

@@ -1,6 +1,6 @@
 # Conferência das três citações do rascunho do estagiário: Rota Norte
 
-- Origem: material da aula, a partir de `documentos/10-...` (o rascunho do estagiário)
+- Origem: material da aula, a partir de `documentos/10__...` (o rascunho do estagiário)
 - Fonte: Planalto (Código Civil) e o portal de súmulas do STJ
 - Conferido em: 12/12/2026
 - Status: vigente

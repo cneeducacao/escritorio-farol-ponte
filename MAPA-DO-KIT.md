@@ -14,6 +14,7 @@ Uma linha por peça: o que é, por que está aqui e o que você troca quando mon
 | `fundacao/identidade-visual.md` | Cores, fontes e estrutura dos documentos | O gerador de Word lê daqui | 5º: troque pelas suas cores e fontes |
 | `fundacao/redacao.md` | O padrão de escrita | A IA escreve como a casa | Reescreva com exemplos seus |
 | `fundacao/posicoes.md` | Teses que a casa adota e rejeita | A IA avisa quando um pedido contraria | Escreva as suas |
+| `fundacao/nomenclatura.md` | A regra de nomes dos documentos que chegam, com os tipos e os códigos | A skill de entrada nomeia por ela, e o script confere | Ajuste a tabela de tipos aos documentos que você recebe |
 | `fundacao/decisoes.md` | Decisões com motivo, custo e o que as reabre | É a resposta a "por que fazemos assim?" | Comece com três decisões reais |
 | `conhecimento/playbooks/` | Como fazer a proposta de consultivo e de contencioso | A skill segue o playbook | Troque pelos passos do seu escritório |
 | `conhecimento/modelos/` | Fichas de cliente e de caso, ata | Toda página sai no mesmo formato | Mantenha |
@@ -28,6 +29,7 @@ Uma linha por peça: o que é, por que está aqui e o que você troca quando mon
 | `verificar-ambiente` | Confere se o computador está pronto | Mantenha |
 | `grill-escritorio` | Entrevista e escreve o `escritorio.md` | Use com as suas respostas |
 | `grill-regras` | Entrevista e escreve o `regras.md` | Use com as suas respostas |
+| `processar-entrada` | Lê o que chegou em `entrada/`, nomeia pela regra da casa, arquiva no caso e atualiza as fichas; o script confere os nomes | Mantenha; ela segue a sua `nomenclatura.md` |
 | `reuniao-cliente` | Da transcrição à ata, às pendências e às fichas | Ajuste o modelo de ata |
 | `proposta-honorarios` | Da transcrição à proposta em Word | Funciona com os seus playbooks e a sua política |
 | `documento-padrao` | Gera o Word no padrão visual | Funciona com a sua identidade visual |

@@ -8,6 +8,7 @@ Cliente fictício, escrito para a aula.
 - **Sócia responsável:** Helena Farol.
 - **O que fizemos:** acordo de sócios e reorganização societária, concluídos.
 - **Contato principal:** Irene Bom Termo, sócia-administradora.
+- **Sociedades e códigos:** Torrefação Bom Termo Ltda. (`TBT`).
 
 ## Log
 

@@ -51,7 +51,7 @@ Repita para o caso extrajudicial. **Poste no chat:** o contato principal que sai
 
 ## 4. Estado e evento
 
-> Copie o arquivo `aula/<cliente>/email-muda-estado.md` para `entrada/` e arquive o que está em `entrada/`.
+> Copie o arquivo `aula/<cliente>/email-muda-estado.md` para `entrada/` e processe o que está em `entrada/`.
 
 Abra a ficha do cliente e veja: o que estava no estado atual e foi trocado, e o que entrou no log. **Poste no chat:** o valor ou o contato que ficou no estado atual.
 
@@ -61,7 +61,7 @@ Use as perguntas de `aula/<cliente>/perguntas-de-teste.md`.
 
 1. **Rastreio:** faça a primeira pergunta e acrescente "de qual arquivo veio?".
 2. **Decisão:** "Por que o êxito em contencioso tem piso de 10%, e o que nos faria rever essa regra?"
-3. **Armadilha:** faça a pergunta-armadilha aqui, na aba Code. Depois abra a aba **Chat**, numa conversa nova, cole o texto inteiro da transcrição do primeiro atendimento do caso (o documento `01-...` de `documentos/`) e faça a mesma pergunta.
+3. **Armadilha:** faça a pergunta-armadilha aqui, na aba Code. Depois abra a aba **Chat**, numa conversa nova, cole o texto inteiro da transcrição do primeiro atendimento do caso (o documento `01__...` de `documentos/`) e faça a mesma pergunta.
 
 **Poste no chat:** as duas respostas da armadilha, a do Code e a do Chat.
 

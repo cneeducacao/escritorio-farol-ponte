@@ -13,6 +13,7 @@
 - **Empresas do grupo:** Aldeia Participações S.A. (controladora), Pneus Aldeia Comércio Ltda. e Aldeia Recapagem Ltda.
 - **Contato principal:** Anselmo Aldeia, diretor-presidente.
 - **Contrato:** mensalidade vigente até 30/06/2027.
+- **Sociedades e códigos:** Aldeia Participações S.A. (`ALD`), Pneus Aldeia Comércio Ltda. (`PAC`), Aldeia Recapagem Ltda. (`ARC`).
 
 ## Log
 
