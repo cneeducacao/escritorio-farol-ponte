@@ -1,6 +1,6 @@
 # Parte 1: a base e o motor
 
-> Domingo, 13/12/2026, das 9h às 13h05, intervalo às 11h11. Antes das 9h: leia "Comece por aqui" e faça a instalação. Durante a aula: deixe este guia aberto ao lado do app do Claude e copie os pedidos com o botão **Copiar**. Para aprofundar, o [ebook](https://imersao-ia-advogados.vercel.app/ebook/).
+> Sábado, 12/12/2026, das 9h às 13h05, intervalo às 11h11. Antes das 9h: leia "Comece por aqui" e faça a instalação. Durante a aula: deixe este guia aberto ao lado do app do Claude e copie os pedidos com o botão **Copiar**. Para aprofundar, o [ebook](https://imersao-ia-advogados.vercel.app/ebook/).
 
 ## Comece por aqui
 
