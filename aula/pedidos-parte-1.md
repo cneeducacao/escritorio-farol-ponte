@@ -15,7 +15,9 @@ Ao fim de cada passo, poste no chat da aula a resposta de uma linha que o instru
 
 Na aba Code, com a pasta `teste-imersao` aberta (a do teste de ontem):
 
-> Baixe com o git o repositório `<endereço do kit>` para a minha Área de Trabalho, numa pasta chamada `escritorio-farol-ponte`. Se o git não estiver instalado, me explique como instalar e pare.
+> Baixe com o git o repositório https://github.com/cneeducacao/escritorio-farol-ponte para a minha Área de Trabalho, numa pasta chamada `escritorio-farol-ponte`. Se o git não estiver instalado, me explique como instalar e pare.
+
+Sem o git: abra o endereço no navegador, clique em **Code** e depois em **Download ZIP**, e descompacte na Área de Trabalho.
 
 Depois, abra a pasta `escritorio-farol-ponte` na aba Code (escolher pasta) e peça:
 
